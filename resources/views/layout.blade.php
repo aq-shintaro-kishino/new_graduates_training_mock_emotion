@@ -34,13 +34,38 @@
                     <i class="fas fa-project-diagram mr-3"></i>
                     プロジェクト
                 </a>
-                <a href="#" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors">
+                <a href="{{ route('search.skills') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('search.skills') ? 'bg-blue-800' : '' }}">
                     <i class="fas fa-search mr-3"></i>
                     スキル検索
                 </a>
-                <a href="#" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors">
+                <a href="{{ route('search.members') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('search.members') ? 'bg-blue-800' : '' }}">
                     <i class="fas fa-users mr-3"></i>
-                    メンバー
+                    メンバー検索
+                </a>
+                
+                <!-- AI機能セクション -->
+                <div class="mt-6 mb-2">
+                    <h3 class="px-4 text-xs font-semibold text-blue-300 uppercase tracking-wider">AI機能</h3>
+                </div>
+                <a href="{{ route('ai.recommendations') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('ai.recommendations') ? 'bg-blue-800' : '' }}">
+                    <i class="fas fa-brain mr-3"></i>
+                    スキル推奨
+                </a>
+                <a href="{{ route('ai.team-builder') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('ai.team-builder') ? 'bg-blue-800' : '' }}">
+                    <i class="fas fa-users-cog mr-3"></i>
+                    チーム編成
+                </a>
+                <a href="{{ route('ai.skill-gap-analysis') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('ai.skill-gap-analysis') ? 'bg-blue-800' : '' }}">
+                    <i class="fas fa-chart-line mr-3"></i>
+                    ギャップ分析
+                </a>
+                
+                <div class="mt-6 mb-2">
+                    <h3 class="px-4 text-xs font-semibold text-blue-300 uppercase tracking-wider">その他</h3>
+                </div>
+                <a href="{{ route('notifications') }}" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors {{ request()->routeIs('notifications') ? 'bg-blue-800' : '' }}">
+                    <i class="fas fa-bell mr-3"></i>
+                    通知センター
                 </a>
                 <a href="#" class="flex items-center px-4 py-3 rounded-lg hover:bg-blue-800 transition-colors">
                     <i class="fas fa-cog mr-3"></i>
